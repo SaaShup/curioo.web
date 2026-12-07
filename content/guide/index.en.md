@@ -34,42 +34,42 @@ slug = 'guide'
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🗺️ Game space</h3>
+<h3 class="card-title">🌀 Around the portal</h3>
 <p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> km</p>
-<p class="card-text text-white-50">The maximum radius of your game area as a Guide.</p>
+<p class="card-text text-white-50">Your Chests and Cards are placed within 5 km of your portal.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🎁 First Map</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Credits</p>
-<p class="card-text text-white-50">Your first Map is free, Credits included.</p>
+<h3 class="card-title">🗺️ Circuits</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
+<p class="card-text text-white-50">The number of Circuits you can create.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🎴 Extra Map</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Credits</p>
-<p class="card-text text-white-50">The cost of each additional Map.</p>
+<h3 class="card-title">🧰 Chests</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">10</span> Chests</p>
+<p class="card-text text-white-50">The maximum number of Chests per Circuit.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">📍 A Circuit</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">3</span> Points</p>
-<p class="card-text text-white-50">The minimum number of Points to form a Circuit.</p>
+<h3 class="card-title">🎴 Guide Cards</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Cards</p>
+<p class="card-text text-white-50">The number of Cards you can create for your places.</p>
 </div>
 </div>
 </div>
 </div>
 
-As a Guide, you place **Points** on your Map, representing hidden **Treasures**, to design Circuits.
+Place your **Treasures** around your Portal and create your own routes.
 { .text-center .mt-5 .mb-0 .fs-5 }
 
 </div>

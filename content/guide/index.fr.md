@@ -34,42 +34,42 @@ slug = 'guide'
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🗺️ Espace de jeu</h3>
+<h3 class="card-title">🌀 Autour du portail</h3>
 <p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> km</p>
-<p class="card-text text-white-50">Rayon maximal de votre zone de jeu en tant que Guide.</p>
+<p class="card-text text-white-50">Vos Coffres et vos Cartes se placent à 5 km maximum de votre portail.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🎁 Première Carte</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Crédits</p>
-<p class="card-text text-white-50">Votre première Carte est gratuite, Crédits inclus.</p>
+<h3 class="card-title">🗺️ Circuits</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
+<p class="card-text text-white-50">Le nombre de Circuits que vous pouvez créer.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">🎴 Carte en plus</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Crédits</p>
-<p class="card-text text-white-50">Le coût de chaque nouvelle Carte supplémentaire.</p>
+<h3 class="card-title">🧰 Coffres</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">10</span> Coffres</p>
+<p class="card-text text-white-50">Le nombre maximum de Coffres par Circuit.</p>
 </div>
 </div>
 </div>
 <div class="col">
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
-<h3 class="card-title">📍 Un Circuit</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">3</span> Points</p>
-<p class="card-text text-white-50">Le minimum de Points pour former un Circuit.</p>
+<h3 class="card-title">🎴 Cartes Guides</h3>
+<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Cartes</p>
+<p class="card-text text-white-50">Le nombre de Cartes que vous pouvez créer pour vos lieux.</p>
 </div>
 </div>
 </div>
 </div>
 
-En tant que Guide, vous placez des **Points** sur votre Carte, représentant des **Trésors**, pour concevoir des Circuits.
+Placez vos **Trésors** autour de votre Portail et créez vos propres parcours.
 { .text-center .mt-5 .mb-0 .fs-5 }
 
 </div>
