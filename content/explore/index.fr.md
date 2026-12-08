@@ -80,7 +80,7 @@ slug = 'explorer'
 </div>
 </div>
 <div class="col d-flex align-items-center justify-content-center">
-<img class="step-illustration" src="/images/1stCCimage.png" alt="">
+<img class="step-illustration" src="/images/explorer-game.webp" width="480" height="1039" loading="lazy" alt="Capture d'écran du jeu CuriOO.city : un explorateur devant un portail et un coffre">
 </div>
 </div>
 

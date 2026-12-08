@@ -35,8 +35,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🌀 Around the portal</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> km</p>
-<p class="card-text text-white-50">Your Chests and Cards are placed within 5 km of your portal.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> km</p>
 </div>
 </div>
 </div>
@@ -44,8 +43,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🗺️ Circuits</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
-<p class="card-text text-white-50">The number of Circuits you can create.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
 </div>
 </div>
 </div>
@@ -53,8 +51,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🧰 Chests</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">10</span> Chests</p>
-<p class="card-text text-white-50">The maximum number of Chests per Circuit.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">10</span> Chests</p>
 </div>
 </div>
 </div>
@@ -62,8 +59,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🎴 Guide Cards</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Cards</p>
-<p class="card-text text-white-50">The number of Cards you can create for your places.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> Cards</p>
 </div>
 </div>
 </div>
@@ -83,30 +79,23 @@ Place your **Treasures** around your Portal and create your own routes.
 Walking Paths
 { .text-secondary .text-center .text-md-start .mb-5 }
 
-<div class="row row-cols-1 row-cols-md-2 g-4">
+<div class="row row-cols-1 row-cols-lg-3 g-4">
 <div class="col">
 <div class="rule-card accent-orange h-100">
-<h3>💰 Credits for your Circuits</h3>
-<p>Each Guide starts with <b>5 free Credits</b> by default.</p>
-<p class="mb-0">You can <b>purchase additional Credits</b> to expand your creations.</p>
+<h3>📍 Placing Points</h3>
+<p>Place your <b>Points</b> around your Portal, within a <b>5 km</b> radius.</p>
+<p class="mb-0">Each Point is a Treasure for Explorers to discover.</p>
 </div>
 </div>
 <div class="col">
 <div class="rule-card accent-purple h-100">
-<h3>📍 Placing Points</h3>
-<p>Each <b>Point</b> placed on your Map costs <b>1 Credit or more</b>.</p>
-<p class="mb-0">You are free to allocate more Credits to certain Points to make them more rewarding.</p>
-</div>
-</div>
-<div class="col">
-<div class="rule-card accent-blue h-100">
 <h3>🔗 Designing Circuits</h3>
-<p>Connect the Points to form Circuits. Each Circuit requires <b>at least 3 Points</b> and consumes <b>1 or more Credits</b>.</p>
+<p>Connect the Points to form Circuits. Each Circuit requires <b>at least 3 Points</b>.</p>
 <p class="mb-0">Only Points connected by Circuits will be visible to Explorers.</p>
 </div>
 </div>
 <div class="col">
-<div class="rule-card accent-dark h-100">
+<div class="rule-card accent-blue h-100">
 <h3>🔒 Modification limits</h3>
 <p>To maintain game integrity, Guides cannot modify or delete Circuits at any time.</p>
 <p class="mb-0">This ensures Explorers have a consistent experience when a Circuit is saved in their <b>Quest Log</b>.</p>
@@ -156,7 +145,7 @@ Walking Paths
 <div class="col">
 <div class="rule-card accent-orange h-100">
 <h3>🎖️ Explorer activity</h3>
-<p class="mb-0">Earn rewards like <b>Credits</b> or <b>Badges</b> when Explorers complete your Circuits.</p>
+<p class="mb-0">Earn rewards like <b>Badges</b> when Explorers complete your Circuits.</p>
 </div>
 </div>
 <div class="col">
@@ -176,51 +165,13 @@ Walking Paths
 </div>
 </section>
 
-<section id="guide-credits" class="page-section dark">
-<div class="container">
-
-## <span class="me-md-2">💰</span><span>Credits</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
-
-CuriooCoins
-{ .text-white-50 .text-center .text-md-start .mb-5 }
-
-<div class="row row-cols-1 row-cols-lg-3 g-4 mx-auto">
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">🪙 What are Credits?</h3>
-<p class="card-text">Virtual currency used to create Circuits and design your game area.</p>
-</div>
-</div>
-</div>
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">📍 How to use them</h3>
-<p class="card-text">Place Points and build Circuits. Once spent, Credits are non-refundable.</p>
-</div>
-</div>
-</div>
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">🧠 Build smart</h3>
-<p class="card-text">Manage your Credits wisely to create impactful Circuits!</p>
-</div>
-</div>
-</div>
-</div>
-
-</div>
-</section>
-
-<section id="guide-ranking" class="page-section">
+<section id="guide-ranking" class="page-section dark">
 <div class="container">
 
 ## <span class="me-md-2">👑</span><span>Leaderboard</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
 
 Compete with other Guides in the curioo.city Leaderboard
-{ .text-secondary .text-center .text-md-start .mb-5 }
+{ .text-white-50 .text-center .text-md-start .mb-5 }
 
 <div class="row row-cols-1 row-cols-lg-3 g-4">
 <div class="col">
@@ -246,7 +197,7 @@ Compete with other Guides in the curioo.city Leaderboard
 </div>
 </section>
 
-<section id="guide-shop" class="page-section dark">
+<section id="guide-shop" class="page-section">
 <div class="container">
 
 ## <span class="me-md-2">🛍️</span><span>Local shop</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
@@ -254,7 +205,7 @@ Compete with other Guides in the curioo.city Leaderboard
 <div class="row g-5 align-items-center mx-auto">
 <div class="col-12 col-lg-5">
 <p class="fs-4 fw-bold">As a Guide, you can create your own local shop.</p>
-<p class="mb-0 text-white-50">Explorers can spend their collected Points in your shop after completing Circuits in your area.</p>
+<p class="mb-0 text-secondary">Explorers can spend their collected Points in your shop after completing Circuits in your area.</p>
 </div>
 <div class="col-12 col-lg-7">
 <div class="row row-cols-1 g-3">

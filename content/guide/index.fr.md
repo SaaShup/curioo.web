@@ -35,8 +35,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🌀 Autour du portail</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> km</p>
-<p class="card-text text-white-50">Vos Coffres et vos Cartes se placent à 5 km maximum de votre portail.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> km</p>
 </div>
 </div>
 </div>
@@ -44,8 +43,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🗺️ Circuits</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
-<p class="card-text text-white-50">Le nombre de Circuits que vous pouvez créer.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
 </div>
 </div>
 </div>
@@ -53,8 +51,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🧰 Coffres</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">10</span> Coffres</p>
-<p class="card-text text-white-50">Le nombre maximum de Coffres par Circuit.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">10</span> Coffres</p>
 </div>
 </div>
 </div>
@@ -62,8 +59,7 @@ slug = 'guide'
 <div class="card card-static text-bg-dark h-100">
 <div class="card-body">
 <h3 class="card-title">🎴 Cartes Guides</h3>
-<p class="card-text fs-1 fw-bolder mb-1"><span class="numbers-increment" data-suffix="">5</span> Cartes</p>
-<p class="card-text text-white-50">Le nombre de Cartes que vous pouvez créer pour vos lieux.</p>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> Cartes</p>
 </div>
 </div>
 </div>
@@ -83,30 +79,23 @@ Placez vos **Trésors** autour de votre Portail et créez vos propres parcours.
 Les Chemins de Marche
 { .text-secondary .text-center .text-md-start .mb-5 }
 
-<div class="row row-cols-1 row-cols-md-2 g-4">
+<div class="row row-cols-1 row-cols-lg-3 g-4">
 <div class="col">
 <div class="rule-card accent-orange h-100">
-<h3>💰 Crédits pour vos Circuits</h3>
-<p>Chaque Guide commence avec <b>5 Crédits gratuits</b> par défaut.</p>
-<p class="mb-0">Vous pouvez <b>acheter des Crédits supplémentaires</b> pour élargir vos possibilités.</p>
+<h3>📍 Placer des Points</h3>
+<p>Placez vos <b>Points</b> autour de votre Portail, dans un rayon de <b>5 km</b>.</p>
+<p class="mb-0">Chaque Point représente un Trésor à découvrir par les Explorateurs.</p>
 </div>
 </div>
 <div class="col">
 <div class="rule-card accent-purple h-100">
-<h3>📍 Placer des Points</h3>
-<p>Chaque <b>Point</b> placé sur votre Carte consomme <b>1 Crédit ou plus</b>.</p>
-<p class="mb-0">Vous êtes libre d’attribuer plus de Crédits à certains Points pour les rendre plus attrayants.</p>
-</div>
-</div>
-<div class="col">
-<div class="rule-card accent-blue h-100">
 <h3>🔗 Créer des Circuits</h3>
-<p>Reliez les Points pour former des Circuits. Chaque Circuit doit contenir <b>au moins 3 Points</b> et consommer <b>1 Crédit ou plus</b>.</p>
+<p>Reliez les Points pour former des Circuits. Chaque Circuit doit contenir <b>au moins 3 Points</b>.</p>
 <p class="mb-0">Seuls les Points reliés par un ou plusieurs Circuits sont visibles par les Explorateurs.</p>
 </div>
 </div>
 <div class="col">
-<div class="rule-card accent-dark h-100">
+<div class="rule-card accent-blue h-100">
 <h3>🔒 Limiter les modifications</h3>
 <p>Pour garantir une expérience de jeu cohérente, les Guides ne peuvent pas modifier ou supprimer leurs Circuits à tout moment.</p>
 <p class="mb-0">Cela permet aux Explorateurs de conserver leur progression si un Circuit est enregistré dans leur <b>Journal de Quêtes</b>.</p>
@@ -156,7 +145,7 @@ Les Chemins de Marche
 <div class="col">
 <div class="rule-card accent-orange h-100">
 <h3>🎖️ Activité des Explorateurs</h3>
-<p class="mb-0">Gagnez des récompenses comme des <b>Crédits</b> ou des <b>Badges</b> lorsque des Explorateurs terminent vos Circuits.</p>
+<p class="mb-0">Gagnez des récompenses comme des <b>Badges</b> lorsque des Explorateurs terminent vos Circuits.</p>
 </div>
 </div>
 <div class="col">
@@ -176,51 +165,13 @@ Les Chemins de Marche
 </div>
 </section>
 
-<section id="guide-credits" class="page-section dark">
-<div class="container">
-
-## <span class="me-md-2">💰</span><span>Les Crédits</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
-
-CuriooCoins
-{ .text-white-50 .text-center .text-md-start .mb-5 }
-
-<div class="row row-cols-1 row-cols-lg-3 g-4 mx-auto">
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">🪙 Qu'est-ce qu'un Crédit ?</h3>
-<p class="card-text">Une monnaie virtuelle utilisée pour créer des Circuits et développer votre zone de jeu.</p>
-</div>
-</div>
-</div>
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">📍 Comment les utiliser</h3>
-<p class="card-text">Placez des Points et construisez des Circuits. Une fois dépensés, les Crédits ne sont pas récupérables.</p>
-</div>
-</div>
-</div>
-<div class="col">
-<div class="card card-static text-bg-dark h-100">
-<div class="card-body">
-<h3 class="card-title">🧠 Planifiez intelligemment</h3>
-<p class="card-text">Gérez vos Crédits avec soin pour créer des Circuits percutants !</p>
-</div>
-</div>
-</div>
-</div>
-
-</div>
-</section>
-
-<section id="guide-ranking" class="page-section">
+<section id="guide-ranking" class="page-section dark">
 <div class="container">
 
 ## <span class="me-md-2">👑</span><span>Classement</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
 
 Rivalisez avec les autres Guides grâce au Classement de curioo.city
-{ .text-secondary .text-center .text-md-start .mb-5 }
+{ .text-white-50 .text-center .text-md-start .mb-5 }
 
 <div class="row row-cols-1 row-cols-lg-3 g-4">
 <div class="col">
@@ -246,7 +197,7 @@ Rivalisez avec les autres Guides grâce au Classement de curioo.city
 </div>
 </section>
 
-<section id="guide-shop" class="page-section dark">
+<section id="guide-shop" class="page-section">
 <div class="container">
 
 ## <span class="me-md-2">🛍️</span><span>Boutique locale</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
@@ -254,7 +205,7 @@ Rivalisez avec les autres Guides grâce au Classement de curioo.city
 <div class="row g-5 align-items-center mx-auto">
 <div class="col-12 col-lg-5">
 <p class="fs-4 fw-bold">En tant que Guide, vous pouvez créer votre propre boutique locale.</p>
-<p class="mb-0 text-white-50">Les Explorateurs peuvent y dépenser leurs Points collectés après avoir terminé des Circuits dans votre zone.</p>
+<p class="mb-0 text-secondary">Les Explorateurs peuvent y dépenser leurs Points collectés après avoir terminé des Circuits dans votre zone.</p>
 </div>
 <div class="col-12 col-lg-7">
 <div class="row row-cols-1 g-3">
