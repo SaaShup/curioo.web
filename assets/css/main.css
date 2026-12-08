@@ -277,3 +277,168 @@ footer .card {
     min-height: 510px;
   }
 }
+
+/* Inner pages built with the home page section pattern (see content/guide) */
+
+#hero.hero-inner {
+  height: 60vh;
+  min-height: 420px;
+}
+
+#hero .hero-lead {
+  display: block;
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: 1.4em;
+  font-weight: 700;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+.page-section {
+  padding: 60px 0;
+}
+
+.page-section.dark {
+  color: #fff;
+  background: #000;
+}
+
+.page-section h2 {
+  font-size: 3em;
+}
+
+#create-guide,
+#play {
+  scroll-margin-top: 95px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 1.4em;
+  font-weight: 800;
+}
+
+.step-number.step-1 {
+  background: #f7941d;
+}
+
+.step-number.step-2 {
+  background: #b669ce;
+}
+
+.step-number.step-3 {
+  background: #3cb4d8;
+}
+
+.step-illustration {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 460px;
+  border: 4px solid #fff;
+  border-radius: 24px;
+}
+
+.page-section .tip {
+  color: #f7941d;
+}
+
+.create-guide-intro {
+  max-width: 720px;
+}
+
+.card.card-static:hover {
+  opacity: 1;
+}
+
+.rule-card {
+  padding: 28px;
+  border-top: 8px solid #000;
+  border-radius: 20px;
+  background: #f5f5f5;
+}
+
+.rule-card h3,
+.page-section .card-title {
+  font-size: 1.4em;
+  font-weight: 700;
+}
+
+.rule-card.accent-orange {
+  border-top-color: #f7941d;
+}
+
+.rule-card.accent-purple {
+  border-top-color: #b669ce;
+}
+
+.rule-card.accent-blue {
+  border-top-color: #3cb4d8;
+}
+
+.color-block {
+  padding: 32px 28px;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 1.15em;
+  font-weight: 700;
+  text-align: center;
+}
+
+.color-block.step-1 {
+  background: #f7941d;
+}
+
+.color-block.step-2 {
+  background: #b669ce;
+}
+
+.color-block.step-3 {
+  background: #3cb4d8;
+}
+
+.role-block {
+  padding: 48px 32px;
+}
+
+.role-block h3 {
+  font-size: 2em;
+  font-weight: 800;
+}
+
+.role-block p {
+  margin-bottom: 24px;
+}
+
+.bestguide img {
+  border-radius: 20px;
+}
+
+.color-block-icon {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 2.4em;
+  line-height: 1;
+}
+
+@media (max-width: 576px) {
+  #hero.hero-inner h2 {
+    font-size: 2.8em;
+  }
+
+  .hero-inner .hero-lead {
+    font-size: 1.1em;
+  }
+
+  .page-section h2 {
+    font-size: 2.2em;
+  }
+}

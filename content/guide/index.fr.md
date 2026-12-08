@@ -10,130 +10,234 @@ slug = 'guide'
     weight = 2
 +++
 
+<section id="hero" class="hero-inner">
 <div class="container">
 
-## Règle du jeux guides
-# Devenez Guide sur **Curioo.city** ! 🌍✨
+## Deviens Guide
 
-## Bienvenue, Guide !  
-Votre mission : créer des Circuits passionnants, attirer des Explorateurs dans votre zone et récolter des récompenses grâce à votre créativité et votre engagement.
+<span class="hero-lead">Crée des Circuits, attire des Explorateurs et fais vivre ta région.</span>
 
---- 
-<br>
-
-### 🌟 **Situation de départ : Votre Carte**
-- **Espace de jeu :**  
-    En tant que Guide, votre zone de jeu s'étend sur un rayon maximal de **5 km**.
-
-- **Votre première Carte :**  
-    Gratuite + **5 Crédits** inclus.
-
-- **Cartes supplémentaires :**  
-    Chaque nouvelle carte coûte **5 Crédits**.
-
-En tant que Guide, vous placez des **Points** sur votre Carte, représentant des **Trésors**, pour concevoir des Circuits.  
-- Un Circuit doit contenir **au moins 3 Points**.
-
----
-<br>
-
-### 🛠️ **Construire un Circuit : Les Chemins de Marche**
-
-- **Crédits pour vos Circuits :**    
-  Chaque Guide commence avec **5 Crédits gratuits** par défaut.  
-  Vous pouvez **acheter des Crédits supplémentaires** pour élargir vos possibilités.
-
-- **Placer des Points :**  
-   Chaque **Point** placé sur votre Carte consomme **1 Crédit ou plus**.  
-   Vous êtes libre d’attribuer plus de Crédits à certains Points pour les rendre plus attrayants.
-
-- **Créer des Circuits :**  
-   Reliez les Points pour former des Circuits.  
-   Chaque Circuit doit contenir **au moins 3 Points** et consommer **1 Crédit ou plus**.  
-   Seuls les Points reliés par un ou plusieurs Circuits sont visibles par les Explorateurs.
-
-- **Limiter les modifications :**  
-   Pour garantir une expérience de jeu cohérente, les Guides ne peuvent pas modifier ou supprimer leurs Circuits à tout moment.  
-   Cela permet aux Explorateurs de conserver leur progression si un Circuit est enregistré dans leur **Journal de Quêtes**.
-
----
-<br>
-
-### 🎯 **Vos Objectifs :**
-
-- **Attirer des Explorateurs :**  
-    Créez des Circuits qui attirent le plus grand nombre de joueurs.  
-
-- **Concevoir des Circuits engageants :**  
-    Recevez des retours positifs et des récompenses de la part des Explorateurs.
-
-💡 **Encouragez les Explorateurs :** Un **système de dons** leur permet de remercier et de soutenir les Guides pour leur créativité et leurs efforts.
-
----
-<br>
-
-### 🏆 **Récompenses pour les Guides :**
-
-- **Récompenses liées à l'activité des Explorateurs :**  
-   Gagnez des récompenses comme des **Crédits** ou des **Badges** lorsque des Explorateurs terminent vos Circuits.
-
-- **Système de dons :**  
-   Les Explorateurs peuvent vous remercier avec des dons s'ils trouvent votre Circuit amusant et bien conçu.
-
-- **Système de trophées :**  
-   Recevez des trophées chaque fois que des Explorateurs terminent un de vos Circuits. Ces trophées montrent votre succès et votre implication.
-
----
-<br>
-
-### 💰 **Crédits (CuriooCoins) :**
-
-- **Qu'est-ce qu'un Crédit ?**  
-    Une monnaie virtuelle utilisée pour créer des Circuits et développer votre zone de jeu.  
-
-- **Comment utiliser les Crédits :**  
-  Placez des Points et construisez des Circuits.  
-  Une fois dépensés, les Crédits ne sont pas récupérables.  
-
-- **Planifiez intelligemment :** 
-  Gérez vos Crédits avec soin pour créer des Circuits percutants !
-
----
-<br>
-
-### 👑 **Classement :**
-
-- Rivalisez avec les autres Guides grâce au **Classement de curioo.city.**  
-  - Découvrez les Guides les plus actifs et créatifs.  
-  - Explorez les types de Circuits qu'ils proposent.  
-  - Consultez le nombre de Coins/récompenses qu'ils ont permis aux Explorateurs de gagner.
-
----
-<br>
-
-### 🛍️ **Boutique local sur curioo.city :**
-
-En tant que Guide, vous pouvez créer votre propre **boutique locale**.  
-- Les Explorateurs peuvent y dépenser leurs Points collectés après avoir terminé des Circuits dans votre zone.  
-- Utilisez votre boutique pour :  
-  - **Financer des événements locaux.**  
-  - Proposer des **objets ou services personnalisés.**  
-  - Soutenir des organisations locales comme des associations, des mairies ou des communautés.
-
----
-<br>
-
-### 🎒 **Prêt à devenir Guide ?**
-
-Commencez à concevoir vos Circuits, attirez des Explorateurs et donnez vie à votre région avec des aventures passionnantes.  
-Votre créativité rendra **curioo.city** inoubliable ! 🚀
+<ul class="nav nav-pills justify-content-center">
+    <li class="nav-item nav-link"><a class="btn btn-dark btn-lg" href="#create-guide">🌀 Crée ton portail</a></li>
+    <li class="nav-item nav-link"><a class="btn btn-dark btn-lg" href="{{< relref "guides" >}}">👑 Voir les Guides</a></li>
+</ul>
 
 </div>
+</section>
+
+<section id="guide-start" class="page-section dark">
+<div class="container">
+
+## <span class="me-md-2">🌟</span><span>Situation de départ</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mx-auto">
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">🌀 Autour du portail</h3>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> km</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">🗺️ Circuits</h3>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">2</span> Circuits</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">🧰 Coffres</h3>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">10</span> Coffres</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">🎴 Cartes Guides</h3>
+<p class="card-text fs-1 fw-bolder mb-0"><span class="numbers-increment" data-suffix="">5</span> Cartes</p>
+</div>
+</div>
+</div>
+</div>
+
+Placez vos **Trésors** autour de votre Portail et créez vos propres parcours.
+{ .text-center .mt-5 .mb-0 .fs-5 }
+
+</div>
+</section>
+
+<section id="guide-build" class="page-section">
+<div class="container">
+
+## <span class="me-md-2">🛠️</span><span>Construire un Circuit</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+Les Chemins de Marche
+{ .text-secondary .text-center .text-md-start .mb-5 }
+
+<div class="row row-cols-1 row-cols-lg-3 g-4">
+<div class="col">
+<div class="rule-card accent-orange h-100">
+<h3>📍 Placer des Points</h3>
+<p>Placez vos <b>Points</b> autour de votre Portail, dans un rayon de <b>5 km</b>.</p>
+<p class="mb-0">Chaque Point représente un Trésor à découvrir par les Explorateurs.</p>
+</div>
+</div>
+<div class="col">
+<div class="rule-card accent-purple h-100">
+<h3>🔗 Créer des Circuits</h3>
+<p>Reliez les Points pour former des Circuits. Chaque Circuit doit contenir <b>au moins 3 Points</b>.</p>
+<p class="mb-0">Seuls les Points reliés par un ou plusieurs Circuits sont visibles par les Explorateurs.</p>
+</div>
+</div>
+<div class="col">
+<div class="rule-card accent-blue h-100">
+<h3>🔒 Limiter les modifications</h3>
+<p>Pour garantir une expérience de jeu cohérente, les Guides ne peuvent pas modifier ou supprimer leurs Circuits à tout moment.</p>
+<p class="mb-0">Cela permet aux Explorateurs de conserver leur progression si un Circuit est enregistré dans leur <b>Journal de Quêtes</b>.</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="guide-goals" class="page-section dark">
+<div class="container">
+
+## <span class="me-md-2">🎯</span><span>Vos objectifs</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row row-cols-1 row-cols-md-2 g-4 mx-auto">
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">🎒 Attirer des Explorateurs</h3>
+<p class="card-text">Créez des Circuits qui attirent le plus grand nombre de joueurs.</p>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark h-100">
+<div class="card-body">
+<h3 class="card-title">✨ Concevoir des Circuits engageants</h3>
+<p class="card-text">Recevez des retours positifs et des récompenses de la part des Explorateurs.</p>
+</div>
+</div>
+</div>
+</div>
+
+💡 **Encouragez les Explorateurs :** un **système de dons** leur permet de remercier et de soutenir les Guides pour leur créativité et leurs efforts.
+{ .text-center .mt-5 .mb-0 .fs-5 }
+
+</div>
+</section>
+
+<section id="guide-rewards" class="page-section">
+<div class="container">
+
+## <span class="me-md-2">🏆</span><span>Récompenses</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row row-cols-1 row-cols-lg-3 g-4">
+<div class="col">
+<div class="rule-card accent-orange h-100">
+<h3>🎖️ Activité des Explorateurs</h3>
+<p class="mb-0">Gagnez des récompenses comme des <b>Badges</b> lorsque des Explorateurs terminent vos Circuits.</p>
+</div>
+</div>
+<div class="col">
+<div class="rule-card accent-purple h-100">
+<h3>💝 Système de dons</h3>
+<p class="mb-0">Les Explorateurs peuvent vous remercier avec des dons s'ils trouvent votre Circuit amusant et bien conçu.</p>
+</div>
+</div>
+<div class="col">
+<div class="rule-card accent-blue h-100">
+<h3>🏅 Système de trophées</h3>
+<p class="mb-0">Recevez des trophées chaque fois que des Explorateurs terminent un de vos Circuits. Ces trophées montrent votre succès et votre implication.</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="guide-ranking" class="page-section dark">
+<div class="container">
+
+## <span class="me-md-2">👑</span><span>Classement</span> { .text-uppercase .mb-3 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+Rivalisez avec les autres Guides grâce au Classement de curioo.city
+{ .text-white-50 .text-center .text-md-start .mb-5 }
+
+<div class="row row-cols-1 row-cols-lg-3 g-4">
+<div class="col">
+<div class="color-block step-1 h-100">
+<span class="color-block-icon">🔥</span>
+<p class="mb-0">Découvrez les Guides les plus actifs et créatifs.</p>
+</div>
+</div>
+<div class="col">
+<div class="color-block step-2 h-100">
+<span class="color-block-icon">🧭</span>
+<p class="mb-0">Explorez les types de Circuits qu'ils proposent.</p>
+</div>
+</div>
+<div class="col">
+<div class="color-block step-3 h-100">
+<span class="color-block-icon">🪙</span>
+<p class="mb-0">Consultez le nombre de Coins/récompenses qu'ils ont permis aux Explorateurs de gagner.</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="guide-shop" class="page-section">
+<div class="container">
+
+## <span class="me-md-2">🛍️</span><span>Boutique locale</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row g-5 align-items-center mx-auto">
+<div class="col-12 col-lg-5">
+<p class="fs-4 fw-bold">En tant que Guide, vous pouvez créer votre propre boutique locale.</p>
+<p class="mb-0 text-secondary">Les Explorateurs peuvent y dépenser leurs Points collectés après avoir terminé des Circuits dans votre zone.</p>
+</div>
+<div class="col-12 col-lg-7">
+<div class="row row-cols-1 g-3">
+<div class="col">
+<div class="card card-static text-bg-dark">
+<div class="card-body d-flex align-items-center"><span class="fs-2 me-3">🎉</span><span><b>Financer des événements locaux.</b></span></div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark">
+<div class="card-body d-flex align-items-center"><span class="fs-2 me-3">🎁</span><span>Proposer des <b>objets ou services personnalisés.</b></span></div>
+</div>
+</div>
+<div class="col">
+<div class="card card-static text-bg-dark">
+<div class="card-body d-flex align-items-center"><span class="fs-2 me-3">🤝</span><span>Soutenir des organisations locales comme des associations, des mairies ou des communautés.</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
 
 <section id="create-guide" class="pb-5 pb-lg-0">
 <div class="container-lg">
 
-## <span class="me-md-2"><img class="portal-icon" src="/images/portal.png" alt=""></span><span>CRÉE TON PORTAIL</span> {.text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .justify-content-center .text-center}
+## <span class="me-md-2"><img class="portal-icon" src="/images/portal.png" alt=""></span><span>CRÉE TON PORTAIL</span> {.text-uppercase .mb-4 .d-flex .flex-column .flex-md-row .align-items-center .justify-content-center .text-center}
+
+Commencez à concevoir vos Circuits, attirez des Explorateurs et donnez vie à votre région avec des aventures passionnantes. Votre créativité rendra **curioo.city** inoubliable ! 🚀
+{ .lead .text-center .mx-auto .mb-5 .create-guide-intro }
 
 <div class="row justify-content-center align-items-end gx-4 gy-5 create-guide-steps">
     <div class="col-12 col-lg-4 mt-0">
