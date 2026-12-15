@@ -18,7 +18,7 @@ img {
 
 ## Explore, play and discover the world
 
-<span style="color: white;">You explore, you guide.<span>
+<span class="hero-lead">You explore, you guide.</span>
 
 <ul class="nav nav-pills justify-content-center">
     <li class="nav-item nav-link"><a class="btn btn-dark btn-lg" href="{{< relref "explore" >}}">🗺 Explore</a></li>
@@ -92,14 +92,41 @@ img {
 </div>
 </section>
 
-<section id="best-guides">
+<section id="roles" class="page-section">
 <div class="container">
 
-## <span class="me-md-2">👑</span><span>Ours best guides </span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+## <span class="me-md-2">🎮</span><span>Two ways to play</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row row-cols-1 row-cols-lg-2 g-4 mx-auto">
+<div class="col">
+<div class="color-block role-block step-3 h-100">
+<span class="color-block-icon">🗺</span>
+<h3>You explore</h3>
+<p>Uncover hidden treasures, complete Circuits and collect cards.</p>
+<a class="btn btn-light btn-lg bg-white" href="{{< relref "explore" >}}">Read the rules</a>
+</div>
+</div>
+<div class="col">
+<div class="color-block role-block step-1 h-100">
+<span class="color-block-icon">🌍</span>
+<h3>You guide</h3>
+<p>Create Circuits, attract Explorers and bring your area to life.</p>
+<a class="btn btn-light btn-lg bg-white" href="{{< relref "guide" >}}">Become a Guide</a>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="best-guides" class="page-section dark">
+<div class="container">
+
+## <span class="me-md-2">👑</span><span>Our best guides </span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
 
 
 Journey designer for fun and unique walks.
-{ .text-secondary .text-center .text-md-start}
+{ .text-white-50 .text-center .text-md-start .mb-5 }
 
 <div class="row mx-auto">
     <div class="col-12 col-md-4 bestguide cursor-pointer" onclick="window.open('https://www.nancy.fr');">

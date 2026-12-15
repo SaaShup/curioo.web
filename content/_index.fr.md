@@ -18,7 +18,7 @@ img {
 
 ## Parcours, joue et découvre le monde
 
-<span style="color: white;">Tu explores, tu guides.</span>
+<span class="hero-lead">Tu explores, tu guides.</span>
 
 <ul class="nav nav-pills justify-content-center">
     <li class="nav-item nav-link"><a class="btn btn-dark btn-lg" href="{{< relref "explore" >}}">🗺 Explorer</a></li>
@@ -91,13 +91,40 @@ img {
 </div>
 </section>
 
-<section id="best-guides">
+<section id="roles" class="page-section">
+<div class="container">
+
+## <span class="me-md-2">🎮</span><span>Deux façons de jouer</span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
+
+<div class="row row-cols-1 row-cols-lg-2 g-4 mx-auto">
+<div class="col">
+<div class="color-block role-block step-3 h-100">
+<span class="color-block-icon">🗺</span>
+<h3>Tu explores</h3>
+<p>Pars à la découverte des trésors cachés, complète des Circuits et collectionne des cartes.</p>
+<a class="btn btn-light btn-lg bg-white" href="{{< relref "explore" >}}">Découvrir les règles</a>
+</div>
+</div>
+<div class="col">
+<div class="color-block role-block step-1 h-100">
+<span class="color-block-icon">🌍</span>
+<h3>Tu guides</h3>
+<p>Crée des Circuits, attire des Explorateurs et fais vivre ta région.</p>
+<a class="btn btn-light btn-lg bg-white" href="{{< relref "guide" >}}">Devenir Guide</a>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="best-guides" class="page-section dark">
 <div class="container">
 
 ## <span class="me-md-2">👑</span><span>Nos Meilleurs Guides </span> { .text-uppercase .mb-5 .d-flex .flex-column .flex-md-row .align-items-center .text-center .text-md-start}
 
 Createur de parcours pour faire des marches amusantes et uniques
-{ .text-secondary .text-center .text-md-start}
+{ .text-white-50 .text-center .text-md-start .mb-5 }
 
 <div class="row mx-auto">
     <div class="col-12 col-md-4 bestguide cursor-pointer" onclick="window.open('https://www.nancy.fr');">

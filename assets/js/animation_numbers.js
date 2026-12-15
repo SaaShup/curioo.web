@@ -23,6 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function animateNumbers() {
     document.querySelectorAll('.numbers-increment').forEach((number) => {
       const target = parseInt(number.textContent, 10);
+      // Text appended once the target is reached. Defaults to '+', override with data-suffix.
+      const suffix = number.dataset.suffix ?? '+';
       let current = 0, counter = 0, inc = target / STEPS;
 
       const timer = setInterval(() => {
@@ -31,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (counter >= STEPS) {
           clearInterval(timer);
-          number.textContent = String(target) + '+';
+          number.textContent = String(target) + suffix;
         } else {
           number.textContent = String(Math.floor(current));
         }
